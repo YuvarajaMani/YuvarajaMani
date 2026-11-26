@@ -2,7 +2,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:0e7490,100:1d4ed8&height=200&section=header&text=Yuvaraja%20Mani&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Backend%20and%20FinTech%20Platforms&descAlignY=58&descSize=18&animation=fadeIn" alt="Yuvaraja Mani" width="100%"/>
 </p>
-
 <p align="center">
   <a href="https://github.com/YuvarajaMani">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=720&lines=Backend+engineer+%E2%80%A2+.NET+%2F+C%23+%2F+ASP.NET;Building+high-throughput+enterprise+APIs;Lease+structuring+%26+asset+management+systems;Secure+by+default%3A+PingOne+OIDC+auth;CI%2FCD+%E2%86%92+ship+fast%2C+ship+safe+%F0%9F%9A%80" alt="Typing intro"/>
